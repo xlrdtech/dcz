@@ -1,10 +1,26 @@
 {
  "source": "instagram-public-profile-embed",
  "user": "thereal_stallyon",
- "fetched": "2026-11-10T18:24:26",
- "posts_count": 85,
- "count": 6,
+ "fetched": "2026-12-12T12:58:29",
+ "posts_count": 86,
+ "count": 7,
+ "pinned": 1,
  "posts": [
+  {
+   "shortcode": "Dguqsk0TDyX",
+   "kind": "post",
+   "published": "2026-12-09",
+   "url": "https://www.instagram.com/p/Dguqsk0TDyX/",
+   "image": "/assets/ig/Dguqsk0TDyX.jpg"
+  },
+  {
+   "shortcode": "DfqIfPazIS3",
+   "kind": "reel",
+   "published": "2026-11-12",
+   "url": "https://www.instagram.com/p/DfqIfPazIS3/",
+   "image": "/assets/ig/DfqIfPazIS3.jpg",
+   "pinned": true
+  },
   {
    "shortcode": "DflBubPTgS-",
    "kind": "reel",
@@ -39,13 +55,6 @@
    "published": "2026-10-20",
    "url": "https://www.instagram.com/p/DevbKMTAIzp/",
    "image": "/assets/ig/DevbKMTAIzp.jpg"
-  },
-  {
-   "shortcode": "DekUKwbTbli",
-   "kind": "post",
-   "published": "2026-10-16",
-   "url": "https://www.instagram.com/p/DekUKwbTbli/",
-   "image": "/assets/ig/DekUKwbTbli.jpg"
   }
  ]
 }
