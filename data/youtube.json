@@ -1,9 +1,16 @@
 {
  "source": "youtube-rss",
  "channel": "UCVWGlmy46QEWFU7emMw1MVQ",
- "fetched": "2026-10-14T04:16:50",
- "count": 12,
+ "fetched": "2026-12-26T14:21:49",
+ "count": 13,
  "videos": [
+  {
+   "id": "sop_yv7fxaA",
+   "title": "Kick That Dust",
+   "published": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=sop_yv7fxaA",
+   "thumb": "https://i.ytimg.com/vi/sop_yv7fxaA/hqdefault.jpg"
+  },
   {
    "id": "YTIyiMDKBZ8",
    "title": "BLACK MAGIC",
