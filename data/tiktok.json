@@ -1,9 +1,29 @@
 {
  "source": "tiktok-public-profile",
  "user": "andremcallister1",
- "fetched": "2026-11-06T17:49:14",
+ "fetched": "2026-12-26T14:23:47",
  "count": 12,
  "videos": [
+  {
+   "id": "7720416113238101278",
+   "published": "2026-12-17",
+   "url": "https://www.tiktok.com/@andremcallister1/video/7720416113238101278"
+  },
+  {
+   "id": "7720303862162230559",
+   "published": "2026-12-17",
+   "url": "https://www.tiktok.com/@andremcallister1/video/7720303862162230559"
+  },
+  {
+   "id": "7720303638328970527",
+   "published": "2026-12-17",
+   "url": "https://www.tiktok.com/@andremcallister1/video/7720303638328970527"
+  },
+  {
+   "id": "7720090996259704095",
+   "published": "2026-12-16",
+   "url": "https://www.tiktok.com/@andremcallister1/video/7720090996259704095"
+  },
   {
    "id": "7701011442077699359",
    "published": "2026-10-26",
@@ -43,26 +63,6 @@
    "id": "7676250828579015966",
    "published": "2026-08-20",
    "url": "https://www.tiktok.com/@andremcallister1/video/7676250828579015966"
-  },
-  {
-   "id": "7675168334081510687",
-   "published": "2026-08-17",
-   "url": "https://www.tiktok.com/@andremcallister1/video/7675168334081510687"
-  },
-  {
-   "id": "7675060628704267550",
-   "published": "2026-08-17",
-   "url": "https://www.tiktok.com/@andremcallister1/video/7675060628704267550"
-  },
-  {
-   "id": "7674845502193552670",
-   "published": "2026-08-17",
-   "url": "https://www.tiktok.com/@andremcallister1/video/7674845502193552670"
-  },
-  {
-   "id": "7629558076718320926",
-   "published": "2026-04-16",
-   "url": "https://www.tiktok.com/@andremcallister1/video/7629558076718320926"
   }
  ]
 }
