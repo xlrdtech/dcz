@@ -1226,6 +1226,39 @@ img[loading="lazy"]:not([width]):not([height]){background:rgba(255,255,255,.03)}
   <p class="gal-live" aria-live="polite"></p>
 </div>
 
+    <!-- SHOW CLIPS: every clip plays in place. One figure per new clip, no article tags here (dcz-air.py keys off them). -->
+    <div class="show-clips" id="showClips">
+      <div class="kicker">Live</div>
+      <h2 style="font-size:clamp(20px,3.6vw,30px)">Show Clips</h2>
+      <div class="sc-grid">
+        <figure class="sc wide"><video controls playsinline preload="none" poster="/assets/video/sc-live-dec20-1.jpg" src="/assets/video/live-dec20-1.mp4" aria-label="Club night, Stal&#39;lyon live"></video><figcaption><b>Club night</b><span>Stal&#39;lyon live &middot; 2:43</span></figcaption></figure>
+        <figure class="sc wide"><video controls playsinline preload="none" poster="/assets/video/sc-live-dec20-2.jpg" src="/assets/video/live-dec20-2.mp4" aria-label="Club night, Stal&#39;lyon live"></video><figcaption><b>Club night</b><span>Stal&#39;lyon live &middot; 2:33</span></figcaption></figure>
+        <figure class="sc"><video controls playsinline preload="none" poster="/assets/video/sc-live-nov10-babyface.jpg" src="/assets/video/live-nov10-babyface.mp4" aria-label="On stage, Stal&#39;lyon live"></video><figcaption><b>On stage</b><span>Stal&#39;lyon live &middot; 0:28</span></figcaption></figure>
+        <figure class="sc"><video controls playsinline preload="none" poster="/assets/video/sc-live-nov4-crowd.jpg" src="/assets/video/live-nov4-crowd.mp4" aria-label="Show night, The crowd"></video><figcaption><b>Show night</b><span>The crowd &middot; 1:06</span></figcaption></figure>
+        <figure class="sc"><video controls playsinline preload="none" poster="/assets/video/sc-live-nov4-stage.jpg" src="/assets/video/live-nov4-stage.mp4" aria-label="Green lights, Stal&#39;lyon on stage"></video><figcaption><b>Green lights</b><span>Stal&#39;lyon on stage &middot; 1:07</span></figcaption></figure>
+        <figure class="sc"><video controls playsinline preload="none" poster="/assets/video/sc-live-dec20-3.jpg" src="/assets/video/live-dec20-3.mp4" aria-label="Club night, From the floor"></video><figcaption><b>Club night</b><span>From the floor &middot; 2:27</span></figcaption></figure>
+        <figure class="sc"><video controls playsinline preload="none" poster="/assets/video/sc-live-rhythm-ryderz.jpg" src="/assets/video/live-rhythm-ryderz.mp4" aria-label="Rhythm Ryderz, On the dance floor"></video><figcaption><b>Rhythm Ryderz</b><span>On the dance floor &middot; 0:58</span></figcaption></figure>
+        <figure class="sc"><video controls playsinline preload="none" poster="/assets/video/sc-rehearsal-nov19.jpg" src="/assets/video/rehearsal-nov19.mp4" aria-label="Rehearsal, Behind the show"></video><figcaption><b>Rehearsal</b><span>Behind the show &middot; 2:50</span></figcaption></figure>
+        <figure class="sc"><video controls playsinline preload="none" poster="/assets/video/sc-kick-that-dust-out-now.jpg" src="/assets/video/kick-that-dust-out-now.mp4" aria-label="Kick That Dust, Out now"></video><figcaption><b>Kick That Dust</b><span>Out now &middot; 0:14</span></figcaption></figure>
+      </div>
+      <style>
+      #shows .show-clips{margin-top:clamp(46px,8vw,74px);padding-top:clamp(30px,6vw,46px);border-top:1px solid var(--line-cool)}
+      #shows .sc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,20px);margin-top:clamp(20px,4vw,32px)}
+      #shows .sc{margin:0;min-width:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#07080b}
+      #shows .sc.wide{grid-column:1/-1}
+      #shows .sc video{display:block;width:100%;aspect-ratio:9/16;object-fit:contain;background:#000}
+      #shows .sc.wide video{aspect-ratio:16/9}
+      #shows .sc figcaption{padding:11px 13px 13px;display:flex;flex-direction:column;gap:2px}
+      #shows .sc b{font-family:var(--serif);font-size:15px;font-weight:600;color:var(--plat-hi)}
+      #shows .sc span{font-size:12px;color:#bcc6d8}
+      @media (min-width:820px){#shows .sc-grid{grid-template-columns:repeat(4,minmax(0,1fr))}#shows .sc.wide{grid-column:span 2}}
+      </style>
+      <script>
+      (function(){var v=[].slice.call(document.querySelectorAll("#showClips video"));
+      v.forEach(function(a){a.addEventListener("play",function(){v.forEach(function(b){if(b!==a)b.pause()})})})})();
+      </script>
+    </div>
+
     <!-- ── THE ARCHIVE ──
          Ships EMPTY. Past shows are moved in here at runtime by the shows module.
          Deliberately placed AFTER <div class="gal-dots">: dcz-air.py appends a new
