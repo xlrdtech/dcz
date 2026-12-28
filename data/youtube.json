@@ -1,9 +1,16 @@
 {
  "source": "youtube-rss",
  "channel": "UCVWGlmy46QEWFU7emMw1MVQ",
- "fetched": "2026-12-26T14:21:49",
- "count": 13,
+ "fetched": "2026-12-28T13:10:45",
+ "count": 14,
  "videos": [
+  {
+   "id": "_fLmat4afZU",
+   "title": "DRE' DAWG'S CONEY ISLE",
+   "published": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=_fLmat4afZU",
+   "thumb": "https://i.ytimg.com/vi/_fLmat4afZU/hqdefault.jpg"
+  },
   {
    "id": "sop_yv7fxaA",
    "title": "Kick That Dust",
