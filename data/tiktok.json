@@ -1,9 +1,19 @@
 {
  "source": "tiktok-public-profile",
  "user": "andremcallister1",
- "fetched": "2026-12-29T00:10:51",
+ "fetched": "2026-12-29T00:41:42",
  "count": 12,
  "videos": [
+  {
+   "id": "7724596554790735135",
+   "published": "2026-12-29",
+   "url": "https://www.tiktok.com/@andremcallister1/video/7724596554790735135"
+  },
+  {
+   "id": "7724591057098329375",
+   "published": "2026-12-29",
+   "url": "https://www.tiktok.com/@andremcallister1/video/7724591057098329375"
+  },
   {
    "id": "7724587147906288927",
    "published": "2026-12-29",
@@ -53,16 +63,6 @@
    "id": "7724578817079119135",
    "published": "2026-12-28",
    "url": "https://www.tiktok.com/@andremcallister1/video/7724578817079119135"
-  },
-  {
-   "id": "7724577870277905694",
-   "published": "2026-12-28",
-   "url": "https://www.tiktok.com/@andremcallister1/video/7724577870277905694"
-  },
-  {
-   "id": "7720416113238101278",
-   "published": "2026-12-17",
-   "url": "https://www.tiktok.com/@andremcallister1/video/7720416113238101278"
   }
  ]
 }
