@@ -1231,6 +1231,9 @@ img[loading="lazy"]:not([width]):not([height]){background:rgba(255,255,255,.03)}
       <div class="kicker">Live</div>
       <h2 style="font-size:clamp(20px,3.6vw,30px)">Show Clips</h2>
       <div class="sc-grid">
+        <figure class="sc"><video controls playsinline preload="none" poster="/assets/video/sc-live-dec30-club.jpg" src="/assets/video/live-dec30-club.mp4" aria-label="Club night, Dec 30, tagged Stal&#39;lyon"></video><figcaption><b>Club night</b><span>@thereal_stallyon, Dec 30 &middot; 1:00</span></figcaption></figure>
+        <figure class="sc"><video controls playsinline preload="none" poster="/assets/video/sc-live-dec20-stage.jpg" src="/assets/video/live-dec20-stage.mp4" aria-label="Stal&#39;lyon live"></video><figcaption><b>On the floor</b><span>Stal&#39;lyon live &middot; 1:11</span></figcaption></figure>
+        <figure class="sc"><video controls playsinline preload="none" poster="/assets/video/sc-line-dance-dec23.jpg" src="/assets/video/line-dance-dec23.mp4" aria-label="Line dance, Da Outside Gang"></video><figcaption><b>Line dance</b><span>Da Outside Gang &middot; 2:25</span></figcaption></figure>
         <figure class="sc wide"><video controls playsinline preload="none" poster="/assets/video/sc-live-dec20-1.jpg" src="/assets/video/live-dec20-1.mp4" aria-label="Club night, Stal&#39;lyon live"></video><figcaption><b>Club night</b><span>Stal&#39;lyon live &middot; 2:43</span></figcaption></figure>
         <figure class="sc wide"><video controls playsinline preload="none" poster="/assets/video/sc-live-dec20-2.jpg" src="/assets/video/live-dec20-2.mp4" aria-label="Club night, Stal&#39;lyon live"></video><figcaption><b>Club night</b><span>Stal&#39;lyon live &middot; 2:33</span></figcaption></figure>
         <figure class="sc"><video controls playsinline preload="none" poster="/assets/video/sc-live-nov10-babyface.jpg" src="/assets/video/live-nov10-babyface.mp4" aria-label="On stage, Stal&#39;lyon live"></video><figcaption><b>On stage</b><span>Stal&#39;lyon live &middot; 0:28</span></figcaption></figure>
@@ -1243,7 +1246,7 @@ img[loading="lazy"]:not([width]):not([height]){background:rgba(255,255,255,.03)}
       </div>
       <style>
       #shows .show-clips{margin-top:clamp(46px,8vw,74px);padding-top:clamp(30px,6vw,46px);border-top:1px solid var(--line-cool)}
-      #shows .sc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,20px);margin-top:clamp(20px,4vw,32px)}
+      #shows .sc-grid{display:grid;grid-auto-flow:dense;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,20px);margin-top:clamp(20px,4vw,32px)}
       #shows .sc{margin:0;min-width:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#07080b}
       #shows .sc.wide{grid-column:1/-1}
       #shows .sc video{display:block;width:100%;aspect-ratio:9/16;object-fit:contain;background:#000}
